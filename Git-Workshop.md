@@ -1,10 +1,9 @@
-I am going to go for a Raymond Hettinger style presentation,
-<https://www.cs.odu.edu/~tkennedy/cs330/s20/Public/languageResources/#python-programming-videos>.
+> I am going to go for a Raymond Hettinger style presentation,
+> <https://www.cs.odu.edu/~tkennedy/cs330/s20/Public/languageResources/#python-programming-videos>.
+>
+> These materials are web-centric (i.e., do not need to be printed and are
+> available at <https://www.cs.odu.edu/~tkennedy/git-workshop>).
 
-These materials are web-centric (i.e., do not need to be printed and are
-available at <https://www.cs.odu.edu/~tkennedy/git-workshop>).
-
----
 
 # Who am I?
 
