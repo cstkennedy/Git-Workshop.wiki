@@ -8,3 +8,8 @@
     - [What is a Commit?](#what-is-a-commit)
     - [Writing Commit Messages](#writing-good-commit-messages)
     - [Branches](#branches)
+  - **[Setting Up a Local Git Repository](#setting-up-a-local-git-repository)**
+    - [Basic Commands](#basic-commands)
+    - [Getting Started](#getting-started)
+    - [Creating a Repo](#creating-a-new-repository)
+    - [Adding Some Code](#adding-some-code)
