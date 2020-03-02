@@ -1,3 +1,10 @@
+---
+Author: Thomas J Kennedy
+Email: tkennedy@cs.odu.edu
+---
+
+
+
 > I am going to go for a Raymond Hettinger style presentation,
 > <https://www.cs.odu.edu/~tkennedy/cs330/s20/Public/languageResources/#python-programming-videos>.
 >
