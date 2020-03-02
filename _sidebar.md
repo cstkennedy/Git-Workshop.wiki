@@ -13,3 +13,5 @@
     - [Getting Started](#getting-started)
     - [Creating a Repo](#creating-a-new-repository)
     - [Adding Some Code](#adding-some-code)
+      - [.gitignore](#gitignore)
+      - [README.md](#readmemd)

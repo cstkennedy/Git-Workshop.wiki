@@ -2438,6 +2438,16 @@ MANIFEST
 
 </details>
 
+  1. Pick one of the two example `.gitignore` files.
+  2. Copy the contents into a new `.gitignore` file in your repo.
+  3. Run `git add .gitignore`
+  4. Run `git commit -m "Add .gitignore file"
+
+
+#### README.md
+
+TBW
+
 ---
 
 Let us start with a local repository (repo). [Watch this recorded discussion](https://youtu.be/kwVHt4opmN8).
