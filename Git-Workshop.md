@@ -2592,7 +2592,7 @@ However, it is about time we added a remote repo. Run
 git remote -v
 ```
 
-You will recieve not output. Since we have not set up a remote repo on Github,
+You will recieve no output. Since we have not set up a remote repo on Github,
 GitLab or another service that is expected.
 
   1. I will assume you have an ssh key pair prepared and set up with your
