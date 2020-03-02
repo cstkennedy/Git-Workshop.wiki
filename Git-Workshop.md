@@ -2363,7 +2363,8 @@ My CS 330 Review Repository has fairly long set of rules.
 
 <details>
 
-<summary>CS 330 .gitignore File</summary>
+<summary><i>CS 330 .gitignore File</i></summary>
+
 ```
 # General Ignore Rules
 **/documentation/
@@ -2434,6 +2435,7 @@ MANIFEST
 **.gcno
 
 ```
+
 </details>
 
 ---
