@@ -2574,8 +2574,8 @@ Let us make one final edit. Let us fix this missing output listing in `README.md
   should be generated.
   ````
 
-  8. Run `git add .`
-  8. Run `git commit -m "Add missing sample output to README"`
+  3. Run `git add .`
+  4. Run `git commit -m "Add missing sample output to README"`
 
 ---
 
