@@ -1,7 +1,7 @@
 **Git Workshop**
 
   - **Introduction**
-    - [Who am I?](Git-Workshop#who-am-i)
+    - [Who am I?](./Git-Workshop.md#who-am-i)
     - [Referenced Courses](Git-Workshop#referenced-courses-materials)
     - [The Broad Strokes](Git-Workshop#the-braod_strokes)
   - **[Git](Git-Workshop#git)**
