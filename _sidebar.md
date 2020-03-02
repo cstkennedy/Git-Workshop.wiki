@@ -1,9 +1,9 @@
 **Git Workshop**
 
   - **Introduction**
-    - [Who am I?](./Git-Workshop.md#who-am-i)
+    - [Who am I?](Git-Workshop#who-am-i)
     - [Referenced Courses](Git-Workshop#referenced-courses-materials)
-    - [The Broad Strokes](Git-Workshop#the-braod_strokes)
+    - [The Broad Strokes](Git-Workshop#the-broad_strokes)
   - **[Git](Git-Workshop#git)**
     - [What is a Commit?](Git-Workshop#what-is-a-commit)
     - [Writing Commit Messages](Git-Workshop#writing-good-commit-messages)
