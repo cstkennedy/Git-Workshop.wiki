@@ -2325,21 +2325,8 @@ your name and email globally (i.e., for all repos) add `--global` after
 
 ### Adding Some Code
 
-TBW
 
 ---
-
-
-
-Let us focus on how each command is used *[in situ](https://www.merriam-webster.com/dictionary/in%20situ)*.
-
-\bSidebar
-
-We will focus on using Git at the command line (i.e., through a CLI). However,
-each command has a direct equivalent in graphical git tools.
-
-\eSidebar
-
 
 Let us start with a local repository (repo). [Watch this recorded discussion](https://youtu.be/kwVHt4opmN8).
 
