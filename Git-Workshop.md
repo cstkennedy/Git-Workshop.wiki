@@ -2160,6 +2160,9 @@ were used for code cleanup based on code linting and style analysis tools.
 The three *style cleanup* branches were eventually merged into `f19-prep`. The
 `f19-prep` branch was later merged into `f19` and `master`.
 
+> The [`git merge` command](https://git-scm.com/docs/merge-strategies) warrants
+> its own discussion. The command will be discussed, if time permits.
+
 ---
 
 ## Workflow Example 2 - This Presentation
