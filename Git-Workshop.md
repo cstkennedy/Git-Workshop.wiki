@@ -2120,7 +2120,7 @@ git -C ~/Courses/Reviews/cs330/s20 log --since 'January 1 2019' --graph --decora
 
 Let us focus on a specific section of the log.
 
-![Git Log Branch Example](./cs330-branch-snip/PNG)
+![Git Log Branch Example](./cs330-branch-snip.PNG)
 
 ---
 
