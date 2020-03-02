@@ -16,4 +16,5 @@
       - [.gitignore](Git-Workshop#gitignore)
       - [README.md](Git-Workshop#readmemd)
       - [Adding Actual Code](Git-Workshop#adding-some-python-code)
-      - [Adding a Remote](Git-Workshop#adding-a-remote)
+    - [Adding a Remote](Git-Workshop#adding-a-remote)
+  - **[Cloning a Repository](Git-Workshop#cloning-an-existing-repository)**

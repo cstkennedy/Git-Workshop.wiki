@@ -2578,7 +2578,7 @@ Let us make one final edit. Let us fix the missing output listing in `README.md`
   4. Run `git commit -m "Add missing sample output to README"`
 
 
-#### Adding a Remote
+### Adding a Remote
 
 Now that we have a repo with actual code... we can:
 
