@@ -2288,7 +2288,7 @@ Since git repos need code... we will use one of my Python lectures from CS 417
 in your web browser.
 
   1. In your terminal create a new folder. You may use any name you choose (provided
-     there are not spaces in the directory name.
+     there are not spaces in the directory name).
 
   ```sh
   mkdir git-workshop
