@@ -57,7 +57,7 @@ reference a few other concepts...
 
    - **Vim (the only editor anyone ever needs)**
    - Configuration Management
-     - External Libaries
+     - External Libraries
      - Cross-compilation
    - Continuous Integration & Deployment
      - [Jenkins](https://jenkins.io/)
